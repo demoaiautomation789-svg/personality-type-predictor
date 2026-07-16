@@ -2,7 +2,7 @@
 
 A machine learning web app that predicts a person's personality type — **Introvert**, **Extrovert**, or **Ambivert** — based on 29 behavioral and psychological traits. Built end-to-end: from data exploration to a deployed, interactive web app.
 
-**🔗 Live Demo:** [Add your Streamlit Cloud link here after deployment]
+**🔗 Live Demo:** [[[[https://personality-type-predictor-built-by-shahzain.streamlit.app]](https://personality-type-predictor-built-by-shahzain.streamlit.app/)]]
 
 ---
 
